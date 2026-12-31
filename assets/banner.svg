@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Miloud Aazzab, AI automation and SaaS builder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10273A"/><stop offset="1" stop-color="#1B5560"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#g)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="64" y="128" font-size="58" font-weight="700" fill="#F5F8F8">Miloud Aazzab</text>
+<text x="66" y="176" font-size="27" fill="#A9D5CF">AI automation and SaaS builder</text>
+<text x="66" y="226" font-size="19" fill="#C9D6DA">Next.js  ·  Supabase  ·  n8n  ·  Google APIs  ·  LLMs  ·  Voice AI</text>
+</g>
+<g stroke="#7FC4BA" stroke-width="2.5" fill="none" stroke-linecap="round">
+<path d="M852 150 H888 M976 150 C1000 150 996 84 1024 84 M976 150 C1000 150 996 216 1024 216"/></g>
+<g fill="#16384A" stroke="#7FC4BA" stroke-width="2.5">
+<rect x="764" y="120" width="88" height="60" rx="12"/><rect x="888" y="120" width="88" height="60" rx="12"/><rect x="1024" y="54" width="104" height="60" rx="12"/><rect x="1024" y="186" width="104" height="60" rx="12"/></g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#F5F8F8" text-anchor="middle"><text x="808" y="156">Data</text><text x="932" y="156">AI</text><text x="1076" y="90">Action</text><text x="1076" y="222">Report</text></g>
+</svg>
