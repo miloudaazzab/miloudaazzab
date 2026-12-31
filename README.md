@@ -1,71 +1,73 @@
-<img src="assets/banner.svg" alt="Miloud Aazzab, AI automation and SaaS builder" width="100%">
+<img src="assets/banner.svg" alt="Miloud Aazzab. I build systems that take over your repetitive work. Automation, AI agents, SaaS and websites. Based in Morocco, working remotely." width="100%">
 
-I build AI automations and web products that take repetitive work off people's hands, and I stay responsible for the result until it works in real use.
+Does your team copy data by hand, answer the same questions every day, or lose track of leads and stock? I design and build the system that takes over that work, and I stay responsible for it until it runs in your business.
 
-My work covers the whole path: understanding the problem, designing the product, connecting the tools, launching it and improving it after launch.
+<a href="mailto:hello@brandscapestudio.com?subject=Project%20request"><img src="assets/button-email.svg" alt="Email me about your project" height="46"></a>
+<a href="https://www.linkedin.com/in/miloudaazzab"><img src="assets/button-linkedin.svg" alt="Message me on LinkedIn" height="46"></a>
 
-## Products and websites
+**hello@brandscapestudio.com** · Arabic, French and English
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/miloudaas7-beep/clickmyjob-showcase"><img src="assets/clickmyjob.jpg" alt="ClickMyJob home page"></a>
-<h3>ClickMyJob</h3>
-<p>Job application platform. AI writes a separate email for each company, and the app sends it on schedule from the user's own Gmail. About 200 people joined within 72 hours.</p>
-<p><a href="https://clickmyjob.com/en">Live site</a> · <a href="https://github.com/miloudaas7-beep/clickmyjob-showcase">Case study</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/miloudaas7-beep/mystocksmart-showcase"><img src="assets/mystocksmart.jpg" alt="My Stock Smart home page"></a>
-<h3>My Stock Smart</h3>
-<p>Inventory, sales, invoices and customer credit in one place, for shops that still work with paper ledgers.</p>
-<p><a href="https://mystocksmart.com">Live site</a> · <a href="https://github.com/miloudaas7-beep/mystocksmart-showcase">Case study</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://cab4you.ma"><img src="assets/cab4you.jpg" alt="Cab4You home page"></a>
-</td>
-<td width="50%" valign="top">
-<h3>Cab4You</h3>
-<p>Private driver website in English, French and Arabic. I worked on its SEO and on Google Analytics 4 tracking for bookings and contact clicks.</p>
-<p><a href="https://cab4you.ma">Live site</a></p>
-</td>
-</tr>
-</table>
+## What I can do for your business
 
-## Automation projects
-
-| Project | What it does | See it |
-| --- | --- | --- |
-| **Job application sender** | Sends personal applications from Gmail with the CV attached, and blocks duplicates and unfinished messages | [Workflow you can download](https://github.com/miloudaas7-beep/n8n-job-application-sender) |
-| **YouTube publishing** | Checks, uploads and verifies Shorts and long videos for a language school | [Case study](https://github.com/miloudaas7-beep/youtube-publishing-automation) |
-| **Voice booking agent** | Demo of an AI agent that speaks on the phone, checks the calendar, books a table and sends an SMS confirmation | [Posted on LinkedIn](https://www.linkedin.com/in/miloudaazzab) |
-| **SmartScout** | Prototype that adapts outreach emails to each company and schedules them through n8n | [Case study](https://github.com/miloudaas7-beep/smartscout-showcase) |
-
-## What I can build for you
-
-- **Workflow automation:** n8n and Make workflows that connect Gmail, Google Sheets, CRMs and APIs
-- **AI features:** personalised writing, classification and assistants built on LLMs
-- **Voice agents:** assistants that answer calls and qualify leads, with ElevenLabs
-- **SaaS products:** sign-in, database, dashboards, credits and admin tools
-- **Websites and marketing:** multilingual sites, SEO, Meta and Google Ads, conversion tracking
-
-## Tools I work with
-
-| Area | Tools |
+| Your situation | What I build |
 | --- | --- |
-| Web | Next.js, React, Tailwind CSS |
-| Data and backend | Supabase, PostgreSQL, REST APIs, webhooks |
-| Automation | n8n, Make |
-| AI | Gemini, Claude, ElevenLabs |
-| Google | Gmail, Sheets, Drive, Maps, Analytics 4 |
+| Calls and bookings are missed | A voice agent that answers, checks the calendar and confirms by SMS |
+| Staff copy data between apps | An n8n or Make workflow that connects Gmail, Sheets, your CRM and other tools |
+| Stock and invoices live on paper | A web app your team can use from a phone |
+| You have a product idea | A complete SaaS: sign-up, database, dashboard and admin tools |
+| Customers do not find you online | A multilingual website with SEO, ads and conversion tracking |
 
-I use AI coding tools such as Claude and Codex in my development process. I define the product, the architecture and the rules, then test the result.
+## Selected work
 
-## About the code
+### ClickMyJob: my own SaaS product
 
-My products and client systems are commercial, so their source code is private. The case studies explain the problem, the solution and how each system works. I am happy to walk through any project in a call.
+<a href="https://clickmyjob.com/en"><img src="assets/clickmyjob.jpg" alt="ClickMyJob home page" width="640"></a>
 
-## Contact
+Job seekers choose companies, AI writes a personal application for each one, and it goes out from their own Gmail at a pace they control.
 
-[LinkedIn](https://www.linkedin.com/in/miloudaazzab) · [hello@brandscapestudio.com](mailto:hello@brandscapestudio.com) · Based in Germany · Arabic, French and English, learning German
+**Result:** more than 350 sign-ups since its launch in December 2026.
+
+[Live site](https://clickmyjob.com/en) · [Case study](https://github.com/miloudaazzab/clickmyjob-showcase)
+
+### My Stock Smart: my own SaaS product
+
+<a href="https://mystocksmart.com"><img src="assets/mystocksmart.jpg" alt="My Stock Smart home page" width="640"></a>
+
+Inventory, sales, invoices and customer credit in one app, for shops that still work with paper ledgers.
+
+[Live site](https://mystocksmart.com) · [Case study](https://github.com/miloudaazzab/mystocksmart-showcase)
+
+### Cab4You: SEO and tracking
+
+<a href="https://cab4you.ma"><img src="assets/cab4you.jpg" alt="Cab4You home page" width="640"></a>
+
+Private driver website in English, French and Arabic. I worked on its SEO and on Google Analytics 4 tracking for bookings and contact clicks.
+
+**Result:** 17,800 impressions and 409 clicks from Google Search between 9 October and 29 December 2026 (Google Search Console).
+
+[Live site](https://cab4you.ma)
+
+### Automations
+
+- **Voice booking agent (demo):** speaks on the phone, checks the calendar, books a table and sends an SMS confirmation. [Watch the video](https://www.linkedin.com/feed/update/urn:li:activity:7535734640448401408/)
+- **YouTube publishing for a language school:** checks, uploads and verifies Shorts and long videos. [Case study](https://github.com/miloudaazzab/youtube-publishing-automation)
+- **Job application sender:** an n8n workflow with duplicate protection and a daily limit. [Download the workflow](https://github.com/miloudaazzab/n8n-job-application-sender)
+
+## How a project runs
+
+1. You describe the task that costs you time.
+2. I propose what to build, what it includes and what it costs.
+3. I build it and we test it together on your real cases.
+4. I launch it and fix what does not work as agreed.
+
+## Tools
+
+Next.js, React, Supabase, PostgreSQL, n8n, Make, ElevenLabs, Gemini, Claude, Gmail, Sheets, Drive, Maps and Analytics 4. I develop with AI coding tools (Claude and Codex), and I define the architecture and test the result myself.
+
+Client systems and commercial products stay private, so this account shows case studies instead of their source code.
+
+## Tell me about your project
+
+Write to [hello@brandscapestudio.com](mailto:hello@brandscapestudio.com?subject=Project%20request) or [message me on LinkedIn](https://www.linkedin.com/in/miloudaazzab). One or two sentences about the task are enough to start.
+
+Brandscape Studio is my studio, based in Morocco. It also makes [product images and videos](https://brandscapestudio.com).
