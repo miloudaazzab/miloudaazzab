@@ -4,14 +4,14 @@ I build AI automations and web products that take repetitive work off people's h
 
 My work covers the whole path: understanding the problem, designing the product, connecting the tools, launching it and improving it after launch.
 
-## Selected work
+## Products and websites
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/miloudaas7-beep/clickmyjob-showcase"><img src="assets/clickmyjob.jpg" alt="ClickMyJob home page"></a>
 <h3>ClickMyJob</h3>
-<p>Job application platform. AI writes a separate email for each company, and the app sends it on schedule from the user's own Gmail.</p>
+<p>Job application platform. AI writes a separate email for each company, and the app sends it on schedule from the user's own Gmail. About 200 people joined within 72 hours.</p>
 <p><a href="https://clickmyjob.com/en">Live site</a> · <a href="https://github.com/miloudaas7-beep/clickmyjob-showcase">Case study</a></p>
 </td>
 <td width="50%" valign="top">
@@ -24,17 +24,23 @@ My work covers the whole path: understanding the problem, designing the product,
 <tr>
 <td width="50%" valign="top">
 <a href="https://cab4you.ma"><img src="assets/cab4you.jpg" alt="Cab4You home page"></a>
+</td>
+<td width="50%" valign="top">
 <h3>Cab4You</h3>
 <p>Private driver website in English, French and Arabic. I worked on its SEO and on Google Analytics 4 tracking for bookings and contact clicks.</p>
 <p><a href="https://cab4you.ma">Live site</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>SmartScout (prototype)</h3>
-<p>AI outreach tool that reads a contact list, adapts the tone to each company, and schedules the emails through n8n. It is where many ideas behind ClickMyJob were first tested.</p>
-<p><a href="https://github.com/miloudaas7-beep/smartscout-showcase">Case study</a></p>
-</td>
 </tr>
 </table>
+
+## Automation projects
+
+| Project | What it does | See it |
+| --- | --- | --- |
+| **Job application sender** | Sends personal applications from Gmail with the CV attached, and blocks duplicates and unfinished messages | [Workflow you can download](https://github.com/miloudaas7-beep/n8n-job-application-sender) |
+| **YouTube publishing** | Checks, uploads and verifies Shorts and long videos for a language school | [Case study](https://github.com/miloudaas7-beep/youtube-publishing-automation) |
+| **Voice booking agent** | Demo of an AI agent that speaks on the phone, checks the calendar, books a table and sends an SMS confirmation | [Posted on LinkedIn](https://www.linkedin.com/in/miloudaazzab) |
+| **SmartScout** | Prototype that adapts outreach emails to each company and schedules them through n8n | [Case study](https://github.com/miloudaas7-beep/smartscout-showcase) |
 
 ## What I can build for you
 
@@ -42,7 +48,7 @@ My work covers the whole path: understanding the problem, designing the product,
 - **AI features:** personalised writing, classification and assistants built on LLMs
 - **Voice agents:** assistants that answer calls and qualify leads, with ElevenLabs
 - **SaaS products:** sign-in, database, dashboards, credits and admin tools
-- **Websites:** multilingual sites with SEO and conversion tracking
+- **Websites and marketing:** multilingual sites, SEO, Meta and Google Ads, conversion tracking
 
 ## Tools I work with
 
@@ -58,8 +64,8 @@ I use AI coding tools such as Claude and Codex in my development process. I defi
 
 ## About the code
 
-My products are commercial, so their source code is private. The case studies explain the problem, the solution and how each system works. I am happy to walk through any project in a call.
+My products and client systems are commercial, so their source code is private. The case studies explain the problem, the solution and how each system works. I am happy to walk through any project in a call.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/miloudaazzab) · Based in Germany · Arabic, French and English, learning German
+[LinkedIn](https://www.linkedin.com/in/miloudaazzab) · [hello@brandscapestudio.com](mailto:hello@brandscapestudio.com) · Based in Germany · Arabic, French and English, learning German
